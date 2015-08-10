@@ -1,0 +1,26 @@
+# The Cataloging Process: In a Nutshell
+
+This list briefly outlines the steps involved in creating new data for the Perseus Catalog, further details of which will each be outlined in separate sections of the wiki. 
+
+1. Identify an edition to be added to the [Perseus Catalog](http://catalog.perseus.org). 
+
+2. Search the Perseus Catalog to make sure the edition in question has not already been cataloged, if it has, add the new URL for the new digital version to the existing record in the [catalog_data](https://github.com/PerseusDL/catalog_data) repository (see the catalog_data wiki for more information on this process).
+_Note:  If an edition is not found in the Perseus Catalog, it is still possible that it may have been cataloged but is not yet in the live catalog. Check the [catalog_pending](https://github.com/PerseusDL/catalog_pending) repository on Github as a final step._
+
+3. Determine if there is a [MODS record](http://www.loc.gov/standards/mods/) for the edition already available through the [Library of Congress catalog](http://catalog.loc.gov) or other potential sources.
+
+4. Download MODS record from relevant location if available for enhancing. If no pre-existing record is already available, create a MODS record using the following [template](https://github.com/PerseusDL/catalog_pending/blob/master/templates/modsrecord.template.xml).
+
+5. Enhance MODS record with appropriate additional information and add analytical cataloging information depending on the category of volume (such as the creation of `<relatedItem type="constituent"> `subrecords for multiple authors and or works in the edition).
+
+6. For each new author identified (new as in there is no authority record for them already in the catalog) in the edition, download and enhance a [MADS authority record](http://www.loc.gov/standards/mads/) from the [Library of Congress Name Authority File (LCNAF) Linked Data service](http://www.loc.gov/standards/mads/). If the author isn't in LCNAF, search for the author in the the [Virtual International Authority File (VIAF)](http://viaf.org) and download a MARCXML record which can then be converted to MADS using the [LC’s XSLT stylesheet](http://www.loc.gov/standards/marcxml/xslt/MARC21slim2MADS.xsl). If no authority record can be identified, create one using the [MADS template](https://github.com/PerseusDL/catalog_pending/blob/master/templates/madsauthorrecordtemplate.xml).
+
+7. Search for work identifiers for works contained within the edition. If no work identifier can be identified for a Latin author-work using canons such as the [Packard Humanities Institute (PHI)](http://latin.packhum.org/index) or STOA, create one and add it to the STOA Registry of Latin Literature. If no work identifier can be identified for a Greek work using the [Thesaurus Linguae Graecae (TLG) Canon](http://www.tlg.uci.edu/canon/fontsel), use tlg-author name as a placeholder to identify this author for a growing list of Greek fragmentary and unknown authors that need identifiers.
+
+8. If the new author-work has been chosen from the Authors-Abbreviation-Editions spreadsheet [List of Standard Editions](https://docs.google.com/spreadsheets/d/1RHN6KBulDGbpKATLU6PtwU4o5xVsaBB6xbQRtKjMyWE/edit#gid=4), update the relevant information such as its cataloging status.
+
+9. Save all files to their relevant locations in your local copy of catalog_pending.
+
+10. Push the final files out to Github catalog_pending repository.
+
+11. Celebrate end of cataloging process with a chocolate bar. Repeat (eating of the chocolate bar that is).
