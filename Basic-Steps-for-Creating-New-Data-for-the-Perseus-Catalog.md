@@ -7,7 +7,7 @@ This list briefly outlines the steps involved in creating new data for the Perse
 2. [Search the Perseus Catalog](https://github.com/PerseusDL/catalog_pending/wiki/Searching-the-Catalog-to-Check-on-the-Status-of-an-Edition-Author-Work) to make sure the edition in question has not already been cataloged, if it has, add the new URL for the new digital version to the existing record in the [catalog_data](https://github.com/PerseusDL/catalog_data) repository (see the [catalog_data wiki](https://github.com/PerseusDL/catalog_data/wiki/Editing-the-MODS-and-MADS-data) for more information on this process).
 _Note:  If an edition is not found in the Perseus Catalog, it is still possible that it may have been cataloged but is not yet in the live catalog. Check the [catalog_pending](https://github.com/PerseusDL/catalog_pending) repository on Github as a final step._
 
-3. Determine if there is a [MODS record](http://www.loc.gov/standards/mods/) for the edition already available through the [Library of Congress catalog](http://catalog.loc.gov) or other potential sources.
+3. [Determine](https://github.com/PerseusDL/catalog_pending/wiki/Finding-MODS-Records-for-Editions) if there is a [MODS record](http://www.loc.gov/standards/mods/) for the edition already available through the [Library of Congress catalog](http://catalog.loc.gov) or other potential sources.
 
 4. Download MODS record from relevant location if available for enhancing. If no pre-existing record is already available, create a MODS record using the following [template](https://github.com/PerseusDL/catalog_pending/blob/master/templates/modsrecord.template.xml).
 
