@@ -9,7 +9,7 @@ _Note:  If an edition is not found in the Perseus Catalog, it is still possible 
 
 3. [Determine](https://github.com/PerseusDL/catalog_pending/wiki/Finding-MODS-Records-for-Editions) if there is a [MODS record](http://www.loc.gov/standards/mods/) for the edition already available through the [Library of Congress catalog](http://catalog.loc.gov) or other potential sources.
 
-4. Download MODS record from relevant location if available for enhancing. If no pre-existing record is already available, create a MODS record using the following [template](https://github.com/PerseusDL/catalog_pending/blob/master/templates/modsrecord.template.xml).
+4. [Download MODS record](https://github.com/PerseusDL/catalog_pending/wiki/Finding-MODS-Records-for-Editions) from relevant location if available for enhancing. If no pre-existing record is already available, create a MODS record using the following [template](https://github.com/PerseusDL/catalog_pending/blob/master/templates/modsrecord.template.xml).
 
 5. Enhance MODS record with appropriate additional information and add analytical cataloging information depending on the category of volume (such as the creation of `<relatedItem type="constituent"> `subrecords for multiple authors and or works in the edition).
 
