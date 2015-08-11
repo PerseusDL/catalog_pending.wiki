@@ -1,0 +1,1 @@
+To see if a MODS record already exists for a book to be cataloged, the [Library of Congress (LC) Catalog](http://catalog.loc.gov) is a good place to start, since all bibliographic records include links to full MODS records that can be downloaded.
