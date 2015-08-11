@@ -1,6 +1,6 @@
 # The Cataloging Process: In a Nutshell
 
-This list briefly outlines the steps involved in creating new data for the Perseus Catalog, further details of which will each be outlined in separate sections of the wiki. 
+This list briefly outlines the steps involved in creating new data for the Perseus Catalog, further details of which will each be outlined in separate sections of the wiki. The ability to add, edit, or delete data in this repository requires permission currently. It will also require the user to clone a local copy of catalog_pending and then commit their changes to Github either using the command line or through an intermediate tool such as Eclipse. 
 
 1. Identify an edition to be added to the [Perseus Catalog](http://catalog.perseus.org). 
 
