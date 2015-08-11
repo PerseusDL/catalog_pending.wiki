@@ -16,3 +16,5 @@ If an author-work-edition is not found in the Perseus Catalog, the next step is 
 The list of Greek and/or Latin authors in the [Authors-Abbreviations-Editions](https://docs.google.com/spreadsheets/d/1RHN6KBulDGbpKATLU6PtwU4o5xVsaBB6xbQRtKjMyWE/edit?usp=sharing) spreadsheet can also be checked to see if this author has already been identified (even if they have not been _cataloged_) along with links to the relevant online authority records and lists of works with relevant identifiers.
 
 Whether your edition is on the List of Standard Editions or is not, your next step will be to either create or download a MODS record for your edition, described here [LINK].
+
+NOTE: One future goal is to have all potential contributors search the [CITE Collection Tables](http://catalog.perseus.org/cite-collections) to check on the status of authors and works.
