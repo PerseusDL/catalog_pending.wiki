@@ -1,4 +1,4 @@
-The following MODS record is for a single author-work edition, with one online link to the HathiTrust.
+The following MODS record is for a single author-work edition (in one volume), with one online link to the HathiTrust.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
