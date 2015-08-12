@@ -1,4 +1,4 @@
-This MODS record follows the same format as the [Single Author-Multiple Works-Single Volume](https://github.com/PerseusDL/catalog_pending/wiki/Multiple-Authors-Multiple-Works-Single-Volume-MODS-Record-Example) with the only major difference being that the `<relatedItem type="constituent">` section include works by 3 different authors.
+This MODS record follows the same format as the [Single Author-Multiple Works-Single Volume](https://github.com/PerseusDL/catalog_pending/wiki/Single-Author-Multiple-Works-MODS-Record-Example) with the only major difference being that the `<relatedItem type="constituent">` section include works by 3 different authors.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
