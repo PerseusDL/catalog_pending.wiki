@@ -22,19 +22,14 @@ The various sections of this wiki as well as this overview assumes an understand
 
 7. For authors in editions that have already been cataloged, no authority record needs to be downloaded. Simply find the authority record for the author in question in Github and add the identifier of the work into the record.
 
-8. For each **new author** identified (new as in there is no authority record for them already in the catalog) in the edition, you will need to take one of the following steps:
+8. For each **new author** identified (new as in there is no authority record for them already in the catalog) in the edition, you will need to take one of the following steps:  
+*Download and enhance a [MADS authority record](http://www.loc.gov/standards/mads/) from the [Library of Congress Name Authority File (LCNAF) Linked Data service](http://www.loc.gov/standards/mads/).  
+*If the author isn't in LCNAF, search for the author in the the [Virtual International Authority File (VIAF)](http://viaf.org) and download a MARCXML record which can then be converted to MADS using the [LC’s XSLT stylesheet](http://www.loc.gov/standards/marcxml/xslt/MARC21slim2MADS.xsl).  
+*If no authority record can be identified, create one using the [MADS template](https://github.com/PerseusDL/catalog_pending/blob/master/templates/madsauthorrecordtemplate.xml).
 
-* Download and enhance a [MADS authority record](http://www.loc.gov/standards/mads/) from the [Library of Congress Name Authority File (LCNAF) Linked Data service](http://www.loc.gov/standards/mads/). 
-
-* If the author isn't in LCNAF, search for the author in the the [Virtual International Authority File (VIAF)](http://viaf.org) and download a MARCXML record which can then be converted to MADS using the [LC’s XSLT stylesheet](http://www.loc.gov/standards/marcxml/xslt/MARC21slim2MADS.xsl).
-
-* If no authority record can be identified, create one using the [MADS template](https://github.com/PerseusDL/catalog_pending/blob/master/templates/madsauthorrecordtemplate.xml).
-
-9. Search for work identifiers for each author-work contained within the edition.
-
-* If no work identifier can be identified for a Latin author-work using canons such as the [Packard Humanities Institute (PHI)](http://latin.packhum.org/index) or STOA, create one and add it to the STOA Registry of Latin Literature. 
-
-* If no work identifier can be identified for a Greek work using the [Thesaurus Linguae Graecae (TLG) Canon (http://www.tlg.uci.edu/canon/fontsel), use tlg-author name as a placeholder to identify this author for a growing list of Greek fragmentary and unknown authors that need identifiers.
+9. Search for work identifiers for each author-work contained within the edition.  
+*If no work identifier can be identified for a Latin author-work using canons such as the [Packard Humanities Institute (PHI)](http://latin.packhum.org/index) or STOA, create one and add it to the STOA Registry of Latin Literature.  
+*If no work identifier can be identified for a Greek work using the [Thesaurus Linguae Graecae (TLG) Canon (http://www.tlg.uci.edu/canon/fontsel), use tlg-author name as a placeholder to identify this author for a growing list of Greek fragmentary and unknown authors that need identifiers.
 
 10. If the new author-work has been chosen from the Authors-Abbreviation-Editions spreadsheet [List of Standard Editions](https://docs.google.com/spreadsheets/d/1RHN6KBulDGbpKATLU6PtwU4o5xVsaBB6xbQRtKjMyWE/edit#gid=4), update the relevant information such as its cataloging status.
 
