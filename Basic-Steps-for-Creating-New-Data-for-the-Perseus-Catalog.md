@@ -2,6 +2,10 @@
 
 This list briefly outlines the steps involved in creating new data for the Perseus Catalog, further details of which will each be outlined in separate sections of the wiki. The ability to add, edit, or delete data in this repository requires permission currently. It will also require the user to clone a local copy of catalog_pending and then commit their changes to Github either using the command line or through an intermediate tool such as Eclipse. 
 
+The various sections of this wiki as well as this overview assumes an understanding of some basic terms and acronyms including MODS, MADS, FRBR, TLG, PHI, CITE, CTS-URNs, etc, For more information on any of these terms, please see the Perseus Catalog Blog’s list of [handy definitions](http://sites.tufts.edu/perseuscatalog/documentation/user-guide/definitions-of-terms/).
+
+## Outline of Steps To Follow in Creating New Data
+
 1. Identify an edition to be added to the [Perseus Catalog](http://catalog.perseus.org). 
 
 2. [Search the Perseus Catalog](https://github.com/PerseusDL/catalog_pending/wiki/Searching-the-Catalog-to-Check-on-the-Status-of-an-Edition-Author-Work) to make sure the edition in question has not already been cataloged, if it has, add the new URL for the new digital version to the existing record in the [catalog_data](https://github.com/PerseusDL/catalog_data) repository (see the [catalog_data wiki](https://github.com/PerseusDL/catalog_data/wiki/Editing-the-MODS-and-MADS-data) for more information on this process).
