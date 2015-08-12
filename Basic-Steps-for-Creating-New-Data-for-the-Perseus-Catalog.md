@@ -27,10 +27,10 @@ The various sections of this wiki as well as this overview assumes an understand
 *If the author isn't in LCNAF, search for the author in the the [Virtual International Authority File (VIAF)](http://viaf.org) and download a MARCXML record which can then be converted to MADS using the [LC’s XSLT stylesheet](http://www.loc.gov/standards/marcxml/xslt/MARC21slim2MADS.xsl).  
 *If no authority record can be identified, create one using the [MADS template](https://github.com/PerseusDL/catalog_pending/blob/master/templates/madsauthorrecordtemplate.xml).
 
-9. Search for **work identifiers **for each author-work contained within the edition:  
-*If cataloging a work that **already has versions** in the Perseus catalog, simply use the appropriate identifier for the work and a CTS-URN and version number will be generated automatically.  
-*If no work identifier can be identified for a **Latin author-work** using canons such as the [Packard Humanities Institute (PHI)](http://latin.packhum.org/index) or STOA, create one and add it to the STOA Registry of Latin Literature.  
-*If no work identifier can be identified for a **Greek work **using the [Thesaurus Linguae Graecae (TLG) Canon] (http://www.tlg.uci.edu/canon/fontsel), use tlg-author name as a placeholder to identify this author for a growing list of Greek fragmentary and unknown authors that need identifiers.
+9. Search for **work identifiers** for each author-work contained within the edition.  
+*If you are cataloging a work that already has versions in the Perseus catalog, simply use the appropriate identifier for the work and a CTS-URN and version number will be generated automatically.  
+*If no work identifier can be identified for a Latin author-work using canons such as the [Packard Humanities Institute(PHI)](http://latin.packhum.org/index) or STOA, create one and add it to the STOA Registry of Latin Literature.  
+*If no work identifier can be identified for a Greek work using the [Thesaurus Linguae Graecae (TLG) Canon(http://www.tlg.uci.edu/canon/fontsel), use tlg-author name as a placeholder to identify this author for a growing list of Greek fragmentary and unknown authors that need identifiers.
 
 10. If the new author-work has been chosen from the Authors-Abbreviation-Editions spreadsheet [List of Standard Editions](https://docs.google.com/spreadsheets/d/1RHN6KBulDGbpKATLU6PtwU4o5xVsaBB6xbQRtKjMyWE/edit#gid=4), update the relevant information such as its cataloging status.
 
