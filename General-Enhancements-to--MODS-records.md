@@ -1,4 +1,4 @@
-After a MODS record has been saved in the appropriate directory, the level and type of cataloging that occurs depends on the type of volume, further described here [LINK]. However, there are several types of information that are typically added to all MODS records. 
+After a MODS record has been saved in the appropriate directory, the level and type of cataloging that occurs depends on the type of volume, further described [here](https://github.com/PerseusDL/catalog_pending/wiki/The-Different-Types-of-Editions-and-the-Addition-of-Analytical-Cataloging-Information). However, there are several types of information that are typically added to all MODS records. 
 
 ## Fixing Errors in the Original Catalog Record
 
