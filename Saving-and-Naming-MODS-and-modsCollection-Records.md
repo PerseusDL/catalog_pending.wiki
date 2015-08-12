@@ -12,3 +12,5 @@ There is ongoing work to consolidate the large number of multi-volume editions i
 
 ## Creating MODS records for Composite Works
 MODS records for composite works (single or multi-volume editions that contain several works by different authors such as the _Anthologia Graeca_ of _Poetae Latini Minores_) are currently being saved in the [Composite Works](https://github.com/PerseusDL/catalog_pending/tree/master/mods/Composite%20Works) folder in catalog_pending.
+
+After saving the files, the next step is to [enhance the MODS records](https://github.com/PerseusDL/catalog_pending/wiki/General-Enhancements-to--MODS-records) with general information before beginning more in-depth cataloging.
