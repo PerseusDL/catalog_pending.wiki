@@ -1,0 +1,1 @@
+If the author for an edition in question can already be found in the Perseus catalog then no authority record needs to be created. At the same time, if a new work is being cataloged for an existing author in the catalog this identifier still needs to be added to their authority record
