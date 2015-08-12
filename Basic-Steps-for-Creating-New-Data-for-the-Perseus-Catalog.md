@@ -20,7 +20,8 @@ The various sections of this wiki as well as this overview assumes an understand
 
 6. [Enhance MODS record](https://github.com/PerseusDL/catalog_pending/wiki/General-Enhancements-to--MODS-records) with appropriate additional information and add [analytical cataloging information](https://github.com/PerseusDL/catalog_pending/wiki/The-Different-Types-of-Editions-and-the-Addition-of-Analytical-Cataloging-Information) depending on the category of volume (such as the creation of `<relatedItem type="constituent"> `subrecords for multiple authors and or works in the edition).
 
-7. For authors in editions that have already been cataloged, no authority record needs to be downloaded. Simply find the authority record for the author in question in Github and add the identifier of the work into the record.
+7. For authors that are already in the Perseus catalog, no authority record needs to be downloaded. Simply find the authority record for the author in question in Github and add the identifier of the work into the record.
+If the work in an edition being cataloged has already been identified previously, then the work identifier will already be in the author record and nothing further regarding authority records and or enhancement needs to be done.
 
 8. For each **new author** identified (new as in there is no authority record for them already in the catalog) in the edition, you will need to take one of the following steps:  
 *Download and enhance a [MADS authority record](http://www.loc.gov/standards/mads/) from the [Library of Congress Name Authority File (LCNAF) Linked Data service](http://www.loc.gov/standards/mads/).  
