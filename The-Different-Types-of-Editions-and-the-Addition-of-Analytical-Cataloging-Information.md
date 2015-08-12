@@ -1,10 +1,24 @@
 The types of editions that have generally been encountered in the process of creating data for the Perseus Catalog have largely fallen into a few different categories, each of which will be defined below, as well as the relevant analytical cataloging steps to be performed. The terminology in this section makes use of some terms as defined by the FRBR (Functional Requirements for Bibliographic Records) Entity-Relationship model such as _work_, _manifestation_, and _expression_, for more on the definition of these terms please go [here](http://archive.ifla.org/VII/s13/frbr/frbr.htm).
 
-## Creating/Enhancing MODS Records for Single _Expression_ of a Work Manifestation
+## Creating/Enhancing MODS Records for **Single Expression of a Work** Manifestation
 
 The quickest MODS records to enhance or create are those for digitized volumes that contain one work by one author (such as an edition of a single work by Cicero), where only a single MODS record is needed. These volumes require no `<relatedItem type="constituent">` component records to be added, only the addition of relevant links and work identifiers.   Most reference works as well need only single MODS records. A sample single expression MODS record can be seen [here](https://github.com/PerseusDL/catalog_pending/wiki/Single-Author-Single-Work-MODS-Record-Example).
 
-## Creating/Enhancing MODS Records for Multiple Work Manifestations
+## Creating/Enhancing MODS Records for **Multiple Work** Manifestations
 
-As outlined in a [2008 white paper](http://www.perseus.tufts.edu/publications/PerseusFRBRExperiment.pdf) about the Perseus Catalog, there are essentially five categories of _multiple work manifestations_, which will be briefly outlined below. An example of a single author-multiple works MODS record can be seen [here](https://github.com/PerseusDL/catalog_pending/wiki/Single-Author-Multiple-Works-MODS-Record-Example).
+As outlined in a [2008 white paper](http://www.perseus.tufts.edu/publications/PerseusFRBRExperiment.pdf) about the Perseus Catalog, there are essentially five categories of _multiple work manifestations_, which will be briefly outlined below. An example of a single author-multiple works MODS record can be seen [here](https://github.com/PerseusDL/catalog_pending/wiki/Single-Author-Multiple-Works-MODS-Record-Example). A multiple author-multiple works MODS record follows the same exact format, with the only  major difference being different authors in the constituent records.
+
+###  1. Single Volume-Single Author-Multiple Expressions of Multiple Works
+An example is a _single volume _containing multiple works by _one author_ (e.g. several orations by Cicero or several plays by Euripides). For volumes such as these, a single MODS record is created in the individual author directory that includes `<relatedItem type="constituent">` _component records _for each individual work, with the addition of relevant work identifiers, page numbers and online links. 
+
+### 2. Single Volume-Multiple Authors-Multiple Expressions of Multiple Works
+This type of edition is represented by _single-volume_ publications that contains works by _several different authors_, such as the orations of 3 different Greek authors, and can include fairly large single volume anthologies such as the _Oxford Book of Latin Verse_.  For these kinds of volumes, a **single MODS record** is created with `<relatedItem type="constituent">` _component records_ created _within_ this same MODS record for each author-work entry. This file would then be saved in the Composite Records directory of catalog_pending in Github.
+
+### Multiple Volumes-Single Author-Single Expression of a Single Work
+Examples of this type of edition include **multi-volume** expressions of _single works_ by _single authors_ such as Livy (_Ab Urbe Condita_) and Thucydides (_Historiae_). 
+
+_Individual MODS records_ are created for each volume (in order to represent the extent of the work included in each volume (e.g. Books VI-X), varying publication dates, and links to the individual digitized volumes), each will contain the unique work identifier, but all of these MODS records are then saved within a top level **modsCollection** file and each MODS record will use the top level ID attribute to indicate the volume number (e.g. mods1, mods2, etc..). For an example, see [here](https://github.com/PerseusDL/catalog_pending/wiki/Single-Author-Single-Work-Multiple-Volumes-modsCollection-Record-Example). 
+
+
+
 
