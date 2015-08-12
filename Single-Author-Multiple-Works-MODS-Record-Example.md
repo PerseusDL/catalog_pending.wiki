@@ -1,4 +1,4 @@
-The following MODS record is for a multi-work volume of Archimedes, with each of the three works having separate `<relatedItem type="constituent">` sections.
+The following MODS record is for a multi-work edition (in one volume) of Archimedes, with each of the three works having separate `<relatedItem type="constituent">` sections.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
