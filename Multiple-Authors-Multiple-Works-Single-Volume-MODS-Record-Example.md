@@ -1,4 +1,4 @@
-This MODS record follows the same format as the Single Author-Single Work-Single Volume with the only major different being that the `<relatedItem type="constituent">` section include works by 3 different authors.
+This MODS record follows the same format as the Single Author-Multiple Works-Single Volume with the only major different being that the `<relatedItem type="constituent">` section include works by 3 different authors.
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
