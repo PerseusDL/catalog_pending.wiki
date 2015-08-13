@@ -1,5 +1,5 @@
 Every author that is part of the Perseus Catalog also has an authority record that is available for download as a MADS record from the [mads directory](https://github.com/PerseusDL/catalog_data/tree/master/mads) in catalog_data.
-When a new (e.g. un-cataloged) author is identified in the process of cataloging a new edition, however, an authority record will need to be either downloaded and enhanced or created for them. This section provides an overview of the basic steps involved in this process.
+When a new (e.g. un-cataloged) author is identified in the process of cataloging a new edition, however, an authority record will need to be either downloaded and enhanced or created for them. This section provides an overview of the basic steps involved in determining if there is an existing authority record and how to download it.
 
 ## Identify author of a work and determine if there is an authority record.
 
@@ -23,9 +23,3 @@ Clicking on the MARC-21 record link takes the user to a MARCXML version of the a
 
 All new MADS files are then saved alphabetically under an individual author name folder created in the [mads directory](https://github.com/PerseusDL/catalog_pending/tree/master/mads) in catalog_pending. 
 
-## Creating MADS records for authors with no authority files
-
-## Creation of “standard” work identifiers for works/authors with none
-[OWN PAGE TO BE CREATED]
-
-## Enhancing MADS record with additional information
