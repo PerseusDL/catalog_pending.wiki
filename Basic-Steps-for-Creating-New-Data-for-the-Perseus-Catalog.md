@@ -2,7 +2,7 @@
 
 This list briefly outlines the steps involved in creating new data for the Perseus Catalog, further details of which will each be outlined in separate sections of the wiki. The ability to add, edit, or delete data in this repository requires permission currently. It will also require the user to clone a local copy of catalog_pending and then commit their changes to Github either using the command line or through an intermediate tool such as Eclipse. 
 
-The various sections of this wiki as well as this overview assumes an understanding of some basic terms and acronyms including MODS, MADS, FRBR, TLG, PHI, CITE, CTS-URNs, etc, For more information on any of these terms, please see the Perseus Catalog Blog’s list of [handy definitions](http://sites.tufts.edu/perseuscatalog/documentation/user-guide/definitions-of-terms/).
+The various sections of this wiki as well as this overview assumes an understanding of some basic terms and acronyms including MODS, MADS, FRBR, TLG, PHI, CITE, CTS URNs, etc, For more information on any of these terms, please see the Perseus Catalog Blog’s list of [handy definitions](http://sites.tufts.edu/perseuscatalog/documentation/user-guide/definitions-of-terms/).
 
 ## Outline of Steps To Follow in Creating New Data
 
@@ -28,7 +28,7 @@ The various sections of this wiki as well as this overview assumes an understand
 *If no authority record can be identified, [create one](https://github.com/PerseusDL/catalog_pending/wiki/Creation-of-MADS-Records-and-General-Enhancement-of-All-Authority-Records) using the [MADS template](https://github.com/PerseusDL/catalog_pending/blob/master/templates/madsauthorrecordtemplate.xml).
 
 9. Search for **work identifiers** for each author-work contained within the edition.  
-*If you are cataloging a work that already has versions in the Perseus catalog, simply use the appropriate identifier for the work and a CTS-URN and version number will be generated automatically.  
+*If you are cataloging a work that already has versions in the Perseus catalog, simply use the appropriate identifier for the work and a CTS URN and version number will be generated automatically.  
 *If no work identifier can be identified for a Latin author-work using canons such as the [Packard Humanities Institute(PHI)](http://latin.packhum.org/index) or STOA, create one and add it to the STOA Registry of Latin Literature.  
 *If no work identifier can be identified for a Greek work using the [Thesaurus Linguae Graecae (TLG) Canon](http://www.tlg.uci.edu/canon/fontsel), use tlg-author name as a placeholder to identify this author for a growing list of Greek fragmentary and unknown authors that need identifiers.
 
