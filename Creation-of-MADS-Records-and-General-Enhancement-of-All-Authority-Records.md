@@ -6,7 +6,7 @@ This template includes elements for authorized headings, variant names, field of
 
 
 ## Creation of  work identifiers for works/authors with no identifiers in standard canons
-For more on the discussion of current procedures, please see [here](https://github.com/PerseusDL/catalog_pending/wiki/CTS-URNs-and-Work-Identifiers:-Overview-and-Perseus-Usage).
+For more on the discussion of current procedures, please see [here](https://github.com/PerseusDL/catalog_pending/wiki/CTS-URNs-and-Work-Identifiers:-Overview-and-Perseus-Catalog-Usage).
 
 
 ## Enhancing MADS record with additional information
