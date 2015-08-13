@@ -23,3 +23,5 @@ Clicking on the MARC-21 record link takes the user to a MARCXML version of the a
 
 All new MADS files are then saved alphabetically under an individual author name folder created in the [mads directory](https://github.com/PerseusDL/catalog_pending/tree/master/mads) in catalog_pending. 
 
+For the next steps on enhancing the MADS record that you have downloaded, go [here](https://github.com/PerseusDL/catalog_pending/wiki/Creation-of-MADS-Records-and-General-Enhancement-of-All-Authority-Records).
+
