@@ -6,11 +6,11 @@ A Suggested Satirical Reading Order:
 
 [Searching the Catalog](https://github.com/PerseusDL/catalog_pending/wiki/Searching-the-Catalog-to-Check-on-the-Status-of-an-Edition,-Author,-or-Work) Is this edition already cataloged?
 
-[Finding MODS Records](https://github.com/PerseusDL/catalog_pending/wiki/Basic-Steps-for-Creating-New-Data-for-the-Perseus-Catalog)--Let's go get some MODS Records!
+[Finding MODS Records](https://github.com/PerseusDL/catalog_pending/wiki/Finding-MODS-Records-for-Editions)  Let's go get some MODS Records!
 
 [Saving and Naming MODS Records](https://github.com/PerseusDL/catalog_pending/wiki/Saving-and-Naming-MODS-and-modsCollection-Records)--Where does my MODS record go?
 
-[Enhancing MODS Records](https://github.com/PerseusDL/catalog_pending/wiki/Basic-Steps-for-Creating-New-Data-for-the-Perseus-Catalog) What do I put in my MODS record?
+[Enhancing MODS Records](https://github.com/PerseusDL/catalog_pending/wiki/General-Enhancements-to--MODS-records) What do I put in my MODS record?
 * [Creating Book Links](https://github.com/PerseusDL/catalog_pending/wiki/Creating-Page-Level-Links-to-Digitized-Books)
 
 [Analytical Cataloging](https://github.com/PerseusDL/catalog_pending/wiki/The-Different-Types-of-Editions-and-the-Addition-of-Analytical-Cataloging-Information) So what exactly is this FRBR you speak of?
