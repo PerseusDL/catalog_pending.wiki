@@ -19,3 +19,4 @@ All of the authority records that are either created or downloaded are enhanced 
 * Links to various online sources ([Wikipedia](http://wikipedia.org), [VIAF](http://viaf.org), [LCNAF](http://id.loc.gov), [Worldcat Identities](https://www.worldcat.org/identities/), and other reference sources).
 * List of work identifiers.
 
+Sample MADS records that have been enhanced can be seen [here](https://github.com/PerseusDL/catalog_pending/wiki/Sample-MADS-Records).
