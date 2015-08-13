@@ -1,4 +1,4 @@
-## The Need for Unique Work Identifiers: 
+## The Need for Unique Work Identifiers
 
 Over the course of cataloging in the last nine years, many works have been encountered that lack any canonical  identifiers, particularly anonymous works, later classical Latin works (due to the relatively early end date of the PHI), fragmentary works, and works by authors later determined to be fictitious.  During the first few years of cataloging, the basic procedure was to simply catalog the work with no identifier.  Starting in 2011 when the catalog first became available online through the eXtensible catalog implementation, the importance of unique identifiers to ideally ultimately support the aggregation of all cataloged works became increasingly important. 
 
