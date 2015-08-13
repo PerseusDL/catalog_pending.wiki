@@ -2,10 +2,10 @@ The types of editions that have generally been encountered in the process of cre
 
 ## Creating/Enhancing MODS Records for **Single Expression of a Work** Manifestation
 
-### Single Volume-Single Author-Single Expression of a Single Work
+### 1. Single Volume-Single Author-Single Expression of a Single Work
 The quickest MODS records to enhance or create are those for individual volumes that contain **one work** by **one author** (such as an edition of a single work by Cicero), where only a **single MODS record** is needed. These volumes require no `<relatedItem type="constituent">` component records to be added, only the addition of relevant digital manifestation links and a work identifier.   Most reference works as well need only single MODS records. A sample single expression of a work in a single volume MODS record can be seen [here](https://github.com/PerseusDL/catalog_pending/wiki/Single-Author-Single-Work-MODS-Record-Example).
 
-### Multiple Volumes-Single Author-Single Expression of a Single Work
+### 2. Multiple Volumes-Single Author-Single Expression of a Single Work
 Examples of this type of edition include **multi-volume** expressions of **single works** by **single authors** such as Livy (_Ab Urbe Condita_) and Thucydides (_Historiae_). 
 
 **Individual MODS records** are created for each volume (in order to represent the extent of the work included in each volume (e.g. Books VI-X), varying publication dates, and links to the individual digitized volumes), each will contain the unique work identifier, but all of these MODS records are then saved within a top level **modsCollection** file and each MODS record will use the top level ID attribute to indicate the volume number (e.g. mods1, mods2, etc..). For an example, see [here](https://github.com/PerseusDL/catalog_pending/wiki/Single-Author-Single-Work-Multiple-Volumes-modsCollection-Record-Example). The final modsCollection file can then be saved in the individual author directory in catalog_pending.
