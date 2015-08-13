@@ -27,7 +27,7 @@ The various sections of this wiki as well as this overview assumes an understand
 *If the author isn't in LCNAF, search for the author in the the [Virtual International Authority File (VIAF)](http://viaf.org) and download a MARCXML record which can then be converted to MADS using the [LC’s XSLT stylesheet](http://www.loc.gov/standards/marcxml/xslt/MARC21slim2MADS.xsl).  
 *If no authority record can be identified, [create one](https://github.com/PerseusDL/catalog_pending/wiki/Creation-of-MADS-Records-and-General-Enhancement-of-All-Authority-Records) using the [MADS template](https://github.com/PerseusDL/catalog_pending/blob/master/templates/madsauthorrecordtemplate.xml).
 
-9. Search for **work identifiers** for each author-work contained within the edition.  
+9. Search for [**work identifiers**](https://github.com/PerseusDL/catalog_pending/wiki/CTS-URNs-and-Work-Identifiers:-Overview-and-Perseus-Catalog-Usage) for each author-work contained within the edition.  
 *If you are cataloging a work that already has versions in the Perseus catalog, simply use the appropriate identifier for the work and a CTS URN and version number will be generated automatically.  
 *If no work identifier can be identified for a Latin author-work using canons such as the [Packard Humanities Institute(PHI)](http://latin.packhum.org/index) or STOA, create one and add it to the STOA Registry of Latin Literature.  
 *If no work identifier can be identified for a Greek work using the [Thesaurus Linguae Graecae (TLG) Canon](http://www.tlg.uci.edu/canon/fontsel), use tlg-author name as a placeholder to identify this author for a growing list of Greek fragmentary and unknown authors that need identifiers.
