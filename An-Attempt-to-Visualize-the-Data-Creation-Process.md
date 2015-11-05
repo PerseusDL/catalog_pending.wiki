@@ -3,3 +3,4 @@ So below you will find a flow chart created to attempt to visualize the data cre
 Nonetheless, having created a flowchart, I feel the need to share it:
 
 ![Flowchart of new data creation for the Perseus Catalog](https://github.com/PerseusDL/catalog_pending/blob/master/doc/img/PerseusCatalogDataCreation.jpg)
+
