@@ -4,3 +4,4 @@ Nonetheless, having created a flowchart, I feel the need to share it:
 
 ![Flowchart of new data creation for the Perseus Catalog](https://github.com/PerseusDL/catalog_pending/blob/master/doc/img/PerseusCatalogDataCreation.jpg)
 
+Update: Thanks to help from the lovely chief software developer of Perseus and Perseids, the flowchart now has a new home as an HTML document with working links, that can be found [here](http://catalog.perseus.tufts.edu/PerseusCatalogDataCreation.html)
