@@ -1,8 +1,8 @@
 # The Cataloging Process: In a Nutshell
 
-This list briefly outlines the steps involved in creating new data for the Perseus Catalog, further details of which will each be outlined in separate sections of the wiki. The ability to add, edit, or delete data in this repository requires permission currently. It will also require the user to clone a local copy of catalog_pending and then commit their changes to Github either using the command line or through an intermediate tool such as Eclipse. 
+This list briefly outlines the steps involved in creating new data for the Perseus Catalog, further details of which will each be outlined in separate sections of the wiki. The ability to add, edit, or delete data in this repository requires permission currently. It will also require the user to clone a local copy of catalog_pending and then commit their changes to Github either using the command line or through an intermediate tool such as Eclipse, SourceTree, etc. If you aren't one for lists, there is also an [interactive flowchart](http://catalog.perseus.tufts.edu/PerseusCatalogDataCreation.html) available that takes you through the steps with links to the appropriate resources.
 
-The various sections of this wiki as well as this overview assumes an understanding of some basic terms and acronyms including MODS, MADS, FRBR, TLG, PHI, CITE, CTS URNs, etc, For more information on any of these terms, please see the Perseus Catalog Blog’s list of [handy definitions](http://sites.tufts.edu/perseuscatalog/documentation/user-guide/definitions-of-terms/).
+The various sections of this wiki as well as this overview assumes an understanding of some basic terms and acronyms including MODS, MADS, FRBR, TLG, PHI, CITE, CTS URNs, etc, For more information on any of these terms, please see the Perseus Catalog Blog’s list of [handy definitions](http://sites.tufts.edu/perseuscatalog/documentation/user-guide/definitions-of-terms/). 
 
 ## Outline of Steps To Follow in Creating New Data
 
